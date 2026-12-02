@@ -211,7 +211,7 @@ Pull requests are welcome.
 
 ## 📜 License
 
-MIT License. Free to use, modify, and deploy.
+
 
 ---
 
