@@ -183,15 +183,7 @@ Open forwarded port **8501**.
 
 ---
 
-## 💡 Pro Tips
 
-* For **real-time server webcam**, run locally
-* For **zero-setup demo**, use Codespaces + browser webcam
-* Want to extend?
-
-  * Add gesture recognition ✋
-  * Add face mesh analytics 🧠
-  * Export landmarks to CSV 📊
 
 ---
 
@@ -202,7 +194,6 @@ Open forwarded port **8501**.
 * Build something cooler on top of it
 
 **Ship fast. Learn faster. 🚀**
-
 
 ---
 
