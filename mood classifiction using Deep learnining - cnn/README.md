@@ -124,16 +124,7 @@ Developed with ❤️ by **Tanmay**
 
 ---
 
-## 🤝 Contributions
 
-Pull requests are welcome.
-If you have ideas for:
-
-* Multi-class emotion detection
-* Model optimization
-* UI improvements
-
-Let’s build it together.
 
 ---
 
