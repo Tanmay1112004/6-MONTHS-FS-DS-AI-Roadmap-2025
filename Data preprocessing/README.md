@@ -213,7 +213,13 @@ Open to roles in:
 
 ---
 
+## ⭐ Support
 
+If you found this useful:
+
+* ⭐ Star the repo
+* 🍴 Fork it
+* 🚀 Build on it
 
 ---
 
