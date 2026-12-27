@@ -177,4 +177,8 @@ Built with passion for **LLMs**, **clean UI**, and **LLMOps excellence**.
 ```txt
 
 ```
+streamlit
+langchain
+langchain-google-genai
+google-generativeai
 ---
