@@ -186,9 +186,7 @@ This project builds upon foundational work by:
 
 ---
 
-## ⭐ Support
 
-If this project helped you explore Generative AI, consider giving it a ⭐ on GitHub.
 
 ---
 
